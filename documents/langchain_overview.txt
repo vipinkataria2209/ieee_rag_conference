@@ -1,0 +1,16 @@
+LangChain is a framework for developing applications powered by language models. 
+It provides a comprehensive set of tools and abstractions for building LLM applications.
+
+Key components of LangChain include:
+- Document Loaders: Load data from various sources (PDFs, web pages, databases)
+- Text Splitters: Break documents into manageable chunks
+- Embeddings: Convert text to vector representations
+- Vector Stores: Store and search embeddings efficiently
+- Chains: Combine multiple components into workflows
+- Agents: Enable LLMs to interact with tools and take actions
+
+LangChain supports multiple LLM providers including OpenAI, Anthropic, and open-source models.
+It also integrates with various vector databases like Chroma, Pinecone, and Weaviate.
+
+The framework simplifies building complex applications like chatbots, question-answering 
+systems, and document analysis tools.
